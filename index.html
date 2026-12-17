@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Radar PassHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+    <h1>Radar de Preços</h1>
+</header>
+
+<main>
+    <section class="cartao seletores">
+        <div class="campo">
+            <label for="seletor-origem">Origem</label>
+            <select id="seletor-origem">
+                <option value="">-- Selecione --</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="seletor-destino">Destino</label>
+            <select id="seletor-destino" disabled>
+                <option value="">-- Selecione --</option>
+            </select>
+        </div>
+    </section>
+
+    <div id="aviso-preco"></div>
+    <div id="historico-precos"></div>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

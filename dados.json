@@ -1,0 +1,6062 @@
+{
+  "BSB-FOR": [
+    {
+      "data": "2026-09-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9023",
+      "preco": 548.51
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6960",
+      "preco": 620.3
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7036",
+      "preco": 677.14
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2332",
+      "preco": 622.48
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7953",
+      "preco": 710.46
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1284",
+      "preco": 709.76
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9307",
+      "preco": 658.58
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6634",
+      "preco": 618.07
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9820",
+      "preco": 716.66
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8949",
+      "preco": 619.7
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2971",
+      "preco": 599.44
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3323",
+      "preco": 549.96
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2629",
+      "preco": 715.03
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4974",
+      "preco": 619.87
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1271",
+      "preco": 780.93
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1234",
+      "preco": 712.88
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3744",
+      "preco": 730.52
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6741",
+      "preco": 710.91
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1354",
+      "preco": 721.03
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8802",
+      "preco": 616.97
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5072",
+      "preco": 690.07
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2389",
+      "preco": 566.37
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5538",
+      "preco": 749.58
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4139",
+      "preco": 562.39
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2057",
+      "preco": 664.9
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9360",
+      "preco": 606.09
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1602",
+      "preco": 689.41
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1144",
+      "preco": 757.16
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9863",
+      "preco": 681.87
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8660",
+      "preco": 758.27
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4033",
+      "preco": 762.86
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2149",
+      "preco": 661.4
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4640",
+      "preco": 686.99
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9623",
+      "preco": 595.49
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4662",
+      "preco": 675.57
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6930",
+      "preco": 626.41
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2404",
+      "preco": 723.9
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6373",
+      "preco": 629.13
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9836",
+      "preco": 779.05
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3925",
+      "preco": 734.48
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3602",
+      "preco": 771.36
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2224",
+      "preco": 668.26
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8003",
+      "preco": 813.8
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3577",
+      "preco": 637.02
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4013",
+      "preco": 657.83
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8954",
+      "preco": 612.66
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6270",
+      "preco": 779.82
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4997",
+      "preco": 569.33
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2082",
+      "preco": 761.04
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2010",
+      "preco": 580.98
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4418",
+      "preco": 690.63
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5964",
+      "preco": 565.68
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2919",
+      "preco": 764.13
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5499",
+      "preco": 723.53
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1890",
+      "preco": 770.7
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7116",
+      "preco": 853.64
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3114",
+      "preco": 640.6
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8392",
+      "preco": 777.39
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5841",
+      "preco": 579.14
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8777",
+      "preco": 662.63
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2095",
+      "preco": 640.74
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4910",
+      "preco": 719.71
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8919",
+      "preco": 751.87
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8653",
+      "preco": 586.14
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5691",
+      "preco": 824.91
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2710",
+      "preco": 688.58
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6182",
+      "preco": 827.92
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1139",
+      "preco": 627.11
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9573",
+      "preco": 498.21
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5770",
+      "preco": 651.18
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6253",
+      "preco": 799.63
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7346",
+      "preco": 687.34
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8329",
+      "preco": 583.37
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9034",
+      "preco": 758.3
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2155",
+      "preco": 898.66
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6555",
+      "preco": 699.44
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6482",
+      "preco": 830.07
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4167",
+      "preco": 673.8
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6447",
+      "preco": 698.51
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4596",
+      "preco": 704.16
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1698",
+      "preco": 613.03
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6615",
+      "preco": 783.54
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3419",
+      "preco": 691.38
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5660",
+      "preco": 757.91
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2581",
+      "preco": 697.4
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3369",
+      "preco": 789.4
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8824",
+      "preco": 681.41
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7048",
+      "preco": 827.97
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7455",
+      "preco": 701.0
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8939",
+      "preco": 669.91
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1052",
+      "preco": 823.14
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8875",
+      "preco": 774.68
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8644",
+      "preco": 820.48
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1837",
+      "preco": 681.21
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5486",
+      "preco": 808.18
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4462",
+      "preco": 668.87
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8880",
+      "preco": 797.05
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3058",
+      "preco": 611.28
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7799",
+      "preco": 791.68
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6596",
+      "preco": 693.18
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3884",
+      "preco": 662.67
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6714",
+      "preco": 497.55
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4438",
+      "preco": 836.0
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6720",
+      "preco": 669.58
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3434",
+      "preco": 925.54
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2584",
+      "preco": 775.01
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4511",
+      "preco": 759.51
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5946",
+      "preco": 665.21
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4975",
+      "preco": 706.26
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1111",
+      "preco": 642.66
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3797",
+      "preco": 777.59
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7051",
+      "preco": 667.56
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6617",
+      "preco": 745.65
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1407",
+      "preco": 687.43
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9740",
+      "preco": 898.7
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3481",
+      "preco": 693.04
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8139",
+      "preco": 862.28
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1249",
+      "preco": 682.9
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9452",
+      "preco": 861.83
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1346",
+      "preco": 754.18
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8986",
+      "preco": 749.91
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4081",
+      "preco": 633.91
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6711",
+      "preco": 792.43
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2424",
+      "preco": 626.93
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3268",
+      "preco": 820.12
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5015",
+      "preco": 612.54
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1961",
+      "preco": 811.95
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2160",
+      "preco": 678.7
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7762",
+      "preco": 934.21
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9828",
+      "preco": 795.64
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5311",
+      "preco": 837.01
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2663",
+      "preco": 687.61
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5914",
+      "preco": 940.19
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5967",
+      "preco": 698.56
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4861",
+      "preco": 621.31
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3001",
+      "preco": 774.27
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4470",
+      "preco": 679.79
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9600",
+      "preco": 838.78
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7188",
+      "preco": 630.9
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4532",
+      "preco": 724.71
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3655",
+      "preco": 674.99
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9100",
+      "preco": 931.1
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6477",
+      "preco": 737.41
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9718",
+      "preco": 666.42
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5139",
+      "preco": 595.74
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9927",
+      "preco": 851.85
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4883",
+      "preco": 715.02
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1107",
+      "preco": 838.04
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9013",
+      "preco": 690.03
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7997",
+      "preco": 667.43
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7110",
+      "preco": 738.89
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4434",
+      "preco": 678.1
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5203",
+      "preco": 866.79
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5895",
+      "preco": 830.69
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4544",
+      "preco": 843.08
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2021",
+      "preco": 808.41
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4438",
+      "preco": 874.0
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6116",
+      "preco": 778.37
+    }
+  ],
+  "CNF-SSA": [
+    {
+      "data": "2026-09-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5417",
+      "preco": 709.45
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6932",
+      "preco": 899.06
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4711",
+      "preco": 905.63
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1009",
+      "preco": 878.33
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6713",
+      "preco": 516.84
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9381",
+      "preco": 756.7
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5591",
+      "preco": 796.73
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4718",
+      "preco": 801.4
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2126",
+      "preco": 837.19
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5275",
+      "preco": 711.94
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5721",
+      "preco": 773.13
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6685",
+      "preco": 743.08
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7056",
+      "preco": 700.55
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9390",
+      "preco": 840.25
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6910",
+      "preco": 821.51
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3504",
+      "preco": 800.16
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3728",
+      "preco": 530.79
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8802",
+      "preco": 810.6
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9618",
+      "preco": 707.94
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3731",
+      "preco": 826.56
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9361",
+      "preco": 885.81
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2016",
+      "preco": 847.34
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1665",
+      "preco": 758.72
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1611",
+      "preco": 767.23
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5075",
+      "preco": 728.49
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1946",
+      "preco": 723.68
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3781",
+      "preco": 806.4
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7740",
+      "preco": 936.3
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9037",
+      "preco": 794.37
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7742",
+      "preco": 802.72
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9410",
+      "preco": 733.43
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8190",
+      "preco": 934.94
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1747",
+      "preco": 878.53
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4155",
+      "preco": 802.23
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9304",
+      "preco": 607.92
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8750",
+      "preco": 797.25
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5714",
+      "preco": 749.39
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8085",
+      "preco": 878.62
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9419",
+      "preco": 973.37
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2940",
+      "preco": 935.62
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1534",
+      "preco": 750.79
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9756",
+      "preco": 807.06
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1832",
+      "preco": 868.32
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4648",
+      "preco": 840.95
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6760",
+      "preco": 954.88
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3637",
+      "preco": 979.16
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8544",
+      "preco": 884.46
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1195",
+      "preco": 821.4
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9876",
+      "preco": 763.28
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5766",
+      "preco": 876.04
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5508",
+      "preco": 995.0
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5991",
+      "preco": 636.23
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1770",
+      "preco": 861.29
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8067",
+      "preco": 800.73
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8771",
+      "preco": 892.35
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1038",
+      "preco": 1000.41
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2650",
+      "preco": 948.4
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6780",
+      "preco": 876.79
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9318",
+      "preco": 889.18
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9819",
+      "preco": 779.12
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7505",
+      "preco": 830.44
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3266",
+      "preco": 913.09
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7656",
+      "preco": 978.49
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9897",
+      "preco": 920.85
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6880",
+      "preco": 1024.4
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2159",
+      "preco": 929.59
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1957",
+      "preco": 618.54
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8161",
+      "preco": 842.48
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8329",
+      "preco": 895.21
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7682",
+      "preco": 997.49
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4109",
+      "preco": 893.76
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5166",
+      "preco": 976.47
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6074",
+      "preco": 865.26
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9723",
+      "preco": 884.74
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7669",
+      "preco": 808.03
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3133",
+      "preco": 637.61
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4004",
+      "preco": 1005.2
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3839",
+      "preco": 903.78
+    }
+  ],
+  "GRU-CWB": [
+    {
+      "data": "2026-09-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1680",
+      "preco": 507.93
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5417",
+      "preco": 487.48
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3122",
+      "preco": 491.74
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9639",
+      "preco": 532.37
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6780",
+      "preco": 533.04
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3000",
+      "preco": 609.17
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4130",
+      "preco": 510.42
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5468",
+      "preco": 599.24
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4811",
+      "preco": 525.92
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4856",
+      "preco": 482.62
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6610",
+      "preco": 486.64
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1176",
+      "preco": 457.43
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3465",
+      "preco": 496.99
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9799",
+      "preco": 518.09
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2040",
+      "preco": 469.29
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7698",
+      "preco": 463.29
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8306",
+      "preco": 518.29
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2512",
+      "preco": 369.49
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1905",
+      "preco": 379.76
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5032",
+      "preco": 600.91
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2213",
+      "preco": 601.11
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7982",
+      "preco": 496.48
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3424",
+      "preco": 520.72
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4073",
+      "preco": 481.0
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5300",
+      "preco": 503.23
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6717",
+      "preco": 466.25
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3146",
+      "preco": 542.23
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4887",
+      "preco": 455.26
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5933",
+      "preco": 507.18
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9221",
+      "preco": 523.7
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5302",
+      "preco": 595.45
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9025",
+      "preco": 403.03
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4557",
+      "preco": 410.26
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7271",
+      "preco": 610.48
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8671",
+      "preco": 540.8
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4477",
+      "preco": 546.54
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9197",
+      "preco": 507.49
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5698",
+      "preco": 500.94
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4064",
+      "preco": 497.68
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1889",
+      "preco": 512.6
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1123",
+      "preco": 540.64
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4494",
+      "preco": 582.82
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4012",
+      "preco": 583.75
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5819",
+      "preco": 616.87
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8237",
+      "preco": 646.77
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9173",
+      "preco": 496.39
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3240",
+      "preco": 490.44
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7056",
+      "preco": 523.85
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8407",
+      "preco": 533.45
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8991",
+      "preco": 557.29
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7045",
+      "preco": 544.9
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5124",
+      "preco": 590.63
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9024",
+      "preco": 618.9
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9284",
+      "preco": 598.2
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9469",
+      "preco": 583.55
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1832",
+      "preco": 559.07
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8717",
+      "preco": 599.73
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2738",
+      "preco": 527.73
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1742",
+      "preco": 567.44
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2641",
+      "preco": 496.86
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3130",
+      "preco": 563.11
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5338",
+      "preco": 498.41
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9057",
+      "preco": 554.47
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2189",
+      "preco": 597.48
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2026",
+      "preco": 568.13
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5370",
+      "preco": 608.26
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5914",
+      "preco": 560.15
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6168",
+      "preco": 654.87
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4734",
+      "preco": 561.26
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2306",
+      "preco": 525.38
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8977",
+      "preco": 594.13
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1765",
+      "preco": 534.47
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7970",
+      "preco": 567.0
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1194",
+      "preco": 372.61
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2351",
+      "preco": 387.97
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3565",
+      "preco": 628.42
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7197",
+      "preco": 611.4
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6771",
+      "preco": 592.86
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4541",
+      "preco": 628.81
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7482",
+      "preco": 640.94
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3132",
+      "preco": 539.67
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7182",
+      "preco": 526.71
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7541",
+      "preco": 518.63
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9412",
+      "preco": 578.26
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5556",
+      "preco": 592.88
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5862",
+      "preco": 511.22
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2207",
+      "preco": 570.11
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8920",
+      "preco": 586.87
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6116",
+      "preco": 607.64
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9876",
+      "preco": 630.91
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9729",
+      "preco": 643.31
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4109",
+      "preco": 652.01
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5842",
+      "preco": 539.27
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2256",
+      "preco": 602.26
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5757",
+      "preco": 539.51
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3373",
+      "preco": 548.96
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5203",
+      "preco": 516.97
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3594",
+      "preco": 502.59
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1876",
+      "preco": 574.82
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1257",
+      "preco": 658.35
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2407",
+      "preco": 617.73
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6000",
+      "preco": 625.26
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6435",
+      "preco": 687.98
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3130",
+      "preco": 554.92
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4267",
+      "preco": 599.42
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6619",
+      "preco": 542.46
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2874",
+      "preco": 519.13
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1107",
+      "preco": 505.41
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5012",
+      "preco": 525.52
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7682",
+      "preco": 584.87
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6137",
+      "preco": 498.82
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5343",
+      "preco": 586.65
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8158",
+      "preco": 610.98
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5835",
+      "preco": 571.51
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7457",
+      "preco": 637.92
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5236",
+      "preco": 616.2
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6199",
+      "preco": 507.27
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7238",
+      "preco": 605.41
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9906",
+      "preco": 510.59
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4230",
+      "preco": 555.27
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1686",
+      "preco": 557.81
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5243",
+      "preco": 576.65
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9649",
+      "preco": 603.33
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7197",
+      "preco": 569.09
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6972",
+      "preco": 601.46
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7732",
+      "preco": 624.77
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8292",
+      "preco": 670.7
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7154",
+      "preco": 648.75
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9915",
+      "preco": 699.4
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7435",
+      "preco": 586.59
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6814",
+      "preco": 582.69
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8214",
+      "preco": 546.34
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6628",
+      "preco": 565.09
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8795",
+      "preco": 531.76
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4661",
+      "preco": 532.95
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7153",
+      "preco": 546.38
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9886",
+      "preco": 547.59
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4924",
+      "preco": 573.71
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4943",
+      "preco": 617.11
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9415",
+      "preco": 588.3
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2136",
+      "preco": 707.57
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5599",
+      "preco": 647.31
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6437",
+      "preco": 706.78
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6114",
+      "preco": 547.34
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2487",
+      "preco": 548.12
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8265",
+      "preco": 552.02
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1589",
+      "preco": 600.04
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2026",
+      "preco": 573.18
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4717",
+      "preco": 615.74
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2033",
+      "preco": 543.24
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7509",
+      "preco": 547.87
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4594",
+      "preco": 676.57
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2272",
+      "preco": 714.66
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4680",
+      "preco": 585.79
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3976",
+      "preco": 668.71
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9275",
+      "preco": 724.1
+    }
+  ],
+  "GRU-GIG": [
+    {
+      "data": "2026-09-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7391",
+      "preco": 643.07
+    },
+    {
+      "data": "2026-09-15",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9527",
+      "preco": 686.83
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2214",
+      "preco": 672.32
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2468",
+      "preco": 649.96
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5452",
+      "preco": 637.78
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4896",
+      "preco": 643.17
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9157",
+      "preco": 616.54
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2677",
+      "preco": 855.26
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3557",
+      "preco": 722.39
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9494",
+      "preco": 826.08
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1651",
+      "preco": 710.17
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4385",
+      "preco": 858.14
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9486",
+      "preco": 650.13
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5817",
+      "preco": 721.25
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7874",
+      "preco": 728.69
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6656",
+      "preco": 615.69
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6167",
+      "preco": 682.06
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1354",
+      "preco": 659.16
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3483",
+      "preco": 607.2
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3841",
+      "preco": 615.86
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2713",
+      "preco": 732.31
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3547",
+      "preco": 700.28
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8566",
+      "preco": 719.18
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2321",
+      "preco": 574.16
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7804",
+      "preco": 668.14
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8509",
+      "preco": 752.43
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8277",
+      "preco": 706.0
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5275",
+      "preco": 761.69
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6887",
+      "preco": 777.83
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8335",
+      "preco": 707.36
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4556",
+      "preco": 817.38
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7949",
+      "preco": 708.26
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4071",
+      "preco": 773.47
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2517",
+      "preco": 732.2
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1591",
+      "preco": 653.29
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2894",
+      "preco": 659.78
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5135",
+      "preco": 668.52
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6556",
+      "preco": 675.54
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6396",
+      "preco": 759.3
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3096",
+      "preco": 665.78
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6523",
+      "preco": 721.73
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3599",
+      "preco": 689.36
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5644",
+      "preco": 607.83
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2920",
+      "preco": 668.6
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8346",
+      "preco": 867.25
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3406",
+      "preco": 732.52
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6195",
+      "preco": 734.24
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3983",
+      "preco": 720.42
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6382",
+      "preco": 755.59
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7643",
+      "preco": 790.19
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6328",
+      "preco": 738.36
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8241",
+      "preco": 749.79
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8076",
+      "preco": 778.26
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9095",
+      "preco": 670.52
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6189",
+      "preco": 757.23
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8499",
+      "preco": 655.01
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9538",
+      "preco": 673.23
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9206",
+      "preco": 721.28
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3197",
+      "preco": 630.57
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3986",
+      "preco": 798.26
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4543",
+      "preco": 749.12
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8228",
+      "preco": 753.74
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8100",
+      "preco": 742.3
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5546",
+      "preco": 589.7
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4423",
+      "preco": 773.14
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6454",
+      "preco": 784.2
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9215",
+      "preco": 732.11
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1624",
+      "preco": 622.95
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6329",
+      "preco": 661.31
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3553",
+      "preco": 691.76
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3210",
+      "preco": 690.63
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8095",
+      "preco": 692.95
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3449",
+      "preco": 729.54
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3453",
+      "preco": 623.01
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1933",
+      "preco": 816.37
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8214",
+      "preco": 671.35
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6225",
+      "preco": 722.13
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2412",
+      "preco": 899.82
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3041",
+      "preco": 669.83
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1900",
+      "preco": 793.12
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4771",
+      "preco": 801.17
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8414",
+      "preco": 784.8
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4787",
+      "preco": 813.51
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7565",
+      "preco": 868.27
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5863",
+      "preco": 854.57
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1568",
+      "preco": 787.03
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8835",
+      "preco": 596.02
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4333",
+      "preco": 747.71
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3945",
+      "preco": 825.94
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3894",
+      "preco": 610.09
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1572",
+      "preco": 665.56
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9980",
+      "preco": 826.27
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9276",
+      "preco": 651.53
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3802",
+      "preco": 761.59
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3562",
+      "preco": 776.03
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7871",
+      "preco": 619.19
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1911",
+      "preco": 703.79
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9244",
+      "preco": 889.83
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2236",
+      "preco": 674.86
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3455",
+      "preco": 784.22
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4252",
+      "preco": 895.31
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7590",
+      "preco": 799.19
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7656",
+      "preco": 771.29
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7472",
+      "preco": 906.33
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5824",
+      "preco": 718.47
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4405",
+      "preco": 831.77
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3462",
+      "preco": 791.85
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4494",
+      "preco": 698.79
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6255",
+      "preco": 677.57
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7441",
+      "preco": 740.35
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2820",
+      "preco": 709.43
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5429",
+      "preco": 755.03
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1301",
+      "preco": 703.8
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8693",
+      "preco": 623.4
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8815",
+      "preco": 695.75
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6158",
+      "preco": 614.8
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6971",
+      "preco": 826.26
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7546",
+      "preco": 768.17
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3862",
+      "preco": 946.79
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2475",
+      "preco": 782.9
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3605",
+      "preco": 883.05
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9442",
+      "preco": 781.62
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3010",
+      "preco": 743.1
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7158",
+      "preco": 788.06
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2011",
+      "preco": 655.69
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6091",
+      "preco": 665.8
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8031",
+      "preco": 698.83
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6722",
+      "preco": 759.05
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9705",
+      "preco": 718.72
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8181",
+      "preco": 664.26
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7781",
+      "preco": 852.55
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5869",
+      "preco": 689.75
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8154",
+      "preco": 886.01
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2520",
+      "preco": 712.3
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9613",
+      "preco": 799.8
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4245",
+      "preco": 892.99
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2958",
+      "preco": 750.98
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2899",
+      "preco": 884.75
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3548",
+      "preco": 923.14
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9274",
+      "preco": 729.46
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1731",
+      "preco": 770.27
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2621",
+      "preco": 745.14
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5027",
+      "preco": 697.7
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3664",
+      "preco": 781.23
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1684",
+      "preco": 740.43
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1438",
+      "preco": 669.21
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3921",
+      "preco": 731.53
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3626",
+      "preco": 766.94
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9394",
+      "preco": 676.52
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3392",
+      "preco": 686.34
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1004",
+      "preco": 823.07
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8452",
+      "preco": 704.77
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4630",
+      "preco": 745.96
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5039",
+      "preco": 833.9
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2835",
+      "preco": 761.91
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5633",
+      "preco": 967.92
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1707",
+      "preco": 815.7
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9010",
+      "preco": 775.84
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4252",
+      "preco": 872.36
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2673",
+      "preco": 827.57
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9822",
+      "preco": 897.9
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9416",
+      "preco": 751.16
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6851",
+      "preco": 644.9
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7515",
+      "preco": 720.38
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3683",
+      "preco": 811.27
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5036",
+      "preco": 687.16
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9463",
+      "preco": 830.69
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1523",
+      "preco": 660.37
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1312",
+      "preco": 746.3
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6313",
+      "preco": 773.12
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2054",
+      "preco": 658.85
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6023",
+      "preco": 715.47
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3487",
+      "preco": 874.42
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6574",
+      "preco": 824.9
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6391",
+      "preco": 839.98
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7874",
+      "preco": 924.54
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7306",
+      "preco": 908.78
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6616",
+      "preco": 739.87
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2605",
+      "preco": 798.33
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3526",
+      "preco": 749.71
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4176",
+      "preco": 805.99
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5103",
+      "preco": 855.82
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3067",
+      "preco": 695.27
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9702",
+      "preco": 809.3
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5389",
+      "preco": 842.92
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1144",
+      "preco": 744.5
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1540",
+      "preco": 970.87
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9571",
+      "preco": 778.26
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8763",
+      "preco": 886.42
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5740",
+      "preco": 792.93
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7445",
+      "preco": 791.91
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9669",
+      "preco": 972.83
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6326",
+      "preco": 766.08
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8212",
+      "preco": 863.94
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6672",
+      "preco": 708.48
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2303",
+      "preco": 759.73
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8515",
+      "preco": 742.42
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6342",
+      "preco": 868.71
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4529",
+      "preco": 766.28
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6789",
+      "preco": 769.08
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6223",
+      "preco": 730.49
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8887",
+      "preco": 752.82
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3722",
+      "preco": 997.76
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9837",
+      "preco": 754.76
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1682",
+      "preco": 792.11
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1980",
+      "preco": 843.23
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9442",
+      "preco": 750.62
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9133",
+      "preco": 782.21
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2450",
+      "preco": 914.43
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4926",
+      "preco": 856.99
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3132",
+      "preco": 902.45
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7688",
+      "preco": 900.16
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3846",
+      "preco": 660.8
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5232",
+      "preco": 830.55
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7347",
+      "preco": 721.25
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4678",
+      "preco": 767.98
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3069",
+      "preco": 840.17
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5850",
+      "preco": 724.03
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9361",
+      "preco": 816.95
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1882",
+      "preco": 880.62
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2011",
+      "preco": 733.0
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9368",
+      "preco": 806.5
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9573",
+      "preco": 729.4
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6717",
+      "preco": 594.42
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5589",
+      "preco": 608.87
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9701",
+      "preco": 1019.13
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8525",
+      "preco": 806.99
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3370",
+      "preco": 878.79
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4139",
+      "preco": 791.81
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2136",
+      "preco": 819.94
+    }
+  ],
+  "POA-REC": [
+    {
+      "data": "2026-09-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8675",
+      "preco": 407.25
+    },
+    {
+      "data": "2026-09-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4207",
+      "preco": 408.79
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9566",
+      "preco": 570.14
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7201",
+      "preco": 345.85
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7933",
+      "preco": 627.77
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5847",
+      "preco": 599.97
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5348",
+      "preco": 634.88
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2465",
+      "preco": 721.8
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5795",
+      "preco": 580.58
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9185",
+      "preco": 597.89
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8967",
+      "preco": 483.81
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1348",
+      "preco": 664.63
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3998",
+      "preco": 530.2
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6591",
+      "preco": 563.86
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8526",
+      "preco": 531.42
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1222",
+      "preco": 608.61
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3858",
+      "preco": 557.23
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8211",
+      "preco": 707.49
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5965",
+      "preco": 577.8
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3198",
+      "preco": 708.53
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7487",
+      "preco": 585.97
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6488",
+      "preco": 693.45
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6728",
+      "preco": 644.63
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1054",
+      "preco": 632.0
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6662",
+      "preco": 570.25
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9533",
+      "preco": 621.5
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5049",
+      "preco": 537.43
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7828",
+      "preco": 616.48
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7901",
+      "preco": 529.05
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5338",
+      "preco": 643.78
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9497",
+      "preco": 723.82
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3322",
+      "preco": 732.24
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2278",
+      "preco": 626.08
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1835",
+      "preco": 684.6
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7741",
+      "preco": 510.47
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3392",
+      "preco": 406.43
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8837",
+      "preco": 580.86
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4161",
+      "preco": 576.77
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5441",
+      "preco": 607.5
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9247",
+      "preco": 720.73
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8217",
+      "preco": 638.62
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9014",
+      "preco": 654.45
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8387",
+      "preco": 674.81
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5753",
+      "preco": 576.95
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1245",
+      "preco": 659.98
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5478",
+      "preco": 563.64
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8516",
+      "preco": 665.6
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1035",
+      "preco": 506.63
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1508",
+      "preco": 769.65
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4727",
+      "preco": 659.38
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1192",
+      "preco": 672.81
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3529",
+      "preco": 627.85
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3897",
+      "preco": 583.91
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5917",
+      "preco": 649.06
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8671",
+      "preco": 518.47
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5570",
+      "preco": 645.67
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2859",
+      "preco": 588.83
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9526",
+      "preco": 614.28
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8767",
+      "preco": 595.57
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6759",
+      "preco": 674.99
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8367",
+      "preco": 597.36
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7905",
+      "preco": 695.32
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2299",
+      "preco": 602.7
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2272",
+      "preco": 761.48
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2867",
+      "preco": 675.75
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6043",
+      "preco": 628.03
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2485",
+      "preco": 521.55
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5468",
+      "preco": 459.24
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1695",
+      "preco": 404.76
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3445",
+      "preco": 622.6
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6873",
+      "preco": 541.02
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9948",
+      "preco": 625.45
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2995",
+      "preco": 551.39
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2616",
+      "preco": 797.11
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2697",
+      "preco": 639.02
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9753",
+      "preco": 761.59
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3285",
+      "preco": 691.15
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1333",
+      "preco": 759.89
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3733",
+      "preco": 638.36
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1993",
+      "preco": 720.14
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9677",
+      "preco": 564.57
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4625",
+      "preco": 546.49
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4107",
+      "preco": 700.38
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2209",
+      "preco": 586.3
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3460",
+      "preco": 723.12
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4263",
+      "preco": 546.3
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9837",
+      "preco": 699.87
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4759",
+      "preco": 698.89
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9880",
+      "preco": 795.98
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7336",
+      "preco": 661.42
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4893",
+      "preco": 735.64
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2578",
+      "preco": 671.77
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2451",
+      "preco": 630.74
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5896",
+      "preco": 706.43
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8719",
+      "preco": 568.92
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8822",
+      "preco": 667.1
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9014",
+      "preco": 597.9
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4997",
+      "preco": 673.84
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4973",
+      "preco": 532.85
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5724",
+      "preco": 823.75
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3902",
+      "preco": 646.88
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2978",
+      "preco": 732.87
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8773",
+      "preco": 694.58
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1395",
+      "preco": 828.51
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5226",
+      "preco": 713.49
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2283",
+      "preco": 663.12
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8564",
+      "preco": 542.36
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7840",
+      "preco": 555.43
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1786",
+      "preco": 693.05
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6484",
+      "preco": 631.33
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "AeroSul",
+      "numero_voo": "AS9087",
+      "preco": 732.96
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6654",
+      "preco": 571.54
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8136",
+      "preco": 758.12
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9987",
+      "preco": 682.71
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1239",
+      "preco": 734.53
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5792",
+      "preco": 712.25
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7367",
+      "preco": 800.97
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6038",
+      "preco": 719.53
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "AeroSul",
+      "numero_voo": "AS4160",
+      "preco": 676.9
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5365",
+      "preco": 605.04
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1922",
+      "preco": 700.19
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1079",
+      "preco": 649.17
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6626",
+      "preco": 693.38
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1152",
+      "preco": 648.73
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6911",
+      "preco": 669.69
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2222",
+      "preco": 638.71
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3084",
+      "preco": 776.15
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9594",
+      "preco": 622.05
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6114",
+      "preco": 736.12
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9243",
+      "preco": 650.13
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6643",
+      "preco": 722.17
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8807",
+      "preco": 666.41
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3975",
+      "preco": 747.76
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3590",
+      "preco": 558.84
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "AeroSul",
+      "numero_voo": "AS5082",
+      "preco": 519.17
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2566",
+      "preco": 462.77
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2604",
+      "preco": 516.0
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6372",
+      "preco": 411.5
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3845",
+      "preco": 729.63
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9314",
+      "preco": 652.0
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "AeroSul",
+      "numero_voo": "AS2779",
+      "preco": 840.39
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7366",
+      "preco": 685.68
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3044",
+      "preco": 840.58
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3166",
+      "preco": 626.7
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "AeroSul",
+      "numero_voo": "AS1945",
+      "preco": 843.34
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8018",
+      "preco": 683.41
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7454",
+      "preco": 733.99
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4896",
+      "preco": 587.14
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "AeroSul",
+      "numero_voo": "AS7212",
+      "preco": 735.2
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6097",
+      "preco": 673.21
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9955",
+      "preco": 624.55
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "AeroSul",
+      "numero_voo": "AS6493",
+      "preco": 730.32
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "AeroSul",
+      "numero_voo": "AS3406",
+      "preco": 870.0
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7934",
+      "preco": 654.38
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "AeroSul",
+      "numero_voo": "AS8500",
+      "preco": 840.01
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6290",
+      "preco": 688.66
+    }
+  ],
+  "SSA-GIG": [
+    {
+      "data": "2026-09-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3894",
+      "preco": 252.25
+    },
+    {
+      "data": "2026-09-15",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3815",
+      "preco": 307.7
+    },
+    {
+      "data": "2026-09-15",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3465",
+      "preco": 260.39
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2059",
+      "preco": 269.24
+    },
+    {
+      "data": "2026-09-16",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9993",
+      "preco": 297.13
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2357",
+      "preco": 259.82
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2903",
+      "preco": 277.33
+    },
+    {
+      "data": "2026-09-17",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7677",
+      "preco": 266.91
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2105",
+      "preco": 278.33
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4665",
+      "preco": 340.19
+    },
+    {
+      "data": "2026-09-18",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5954",
+      "preco": 299.16
+    },
+    {
+      "data": "2026-09-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6954",
+      "preco": 321.75
+    },
+    {
+      "data": "2026-09-20",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6520",
+      "preco": 346.29
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6291",
+      "preco": 277.16
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4948",
+      "preco": 300.37
+    },
+    {
+      "data": "2026-09-21",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8834",
+      "preco": 282.52
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4854",
+      "preco": 257.19
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9858",
+      "preco": 268.56
+    },
+    {
+      "data": "2026-09-22",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8591",
+      "preco": 293.96
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9296",
+      "preco": 263.54
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2315",
+      "preco": 268.82
+    },
+    {
+      "data": "2026-09-23",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1563",
+      "preco": 274.11
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3175",
+      "preco": 248.07
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6873",
+      "preco": 294.99
+    },
+    {
+      "data": "2026-09-24",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8301",
+      "preco": 260.9
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6709",
+      "preco": 280.88
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9755",
+      "preco": 296.49
+    },
+    {
+      "data": "2026-09-25",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8030",
+      "preco": 337.96
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3791",
+      "preco": 299.77
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2851",
+      "preco": 322.22
+    },
+    {
+      "data": "2026-09-26",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9639",
+      "preco": 296.78
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5094",
+      "preco": 353.08
+    },
+    {
+      "data": "2026-09-27",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8493",
+      "preco": 322.18
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9087",
+      "preco": 274.51
+    },
+    {
+      "data": "2026-09-28",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7310",
+      "preco": 266.25
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4386",
+      "preco": 270.2
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8681",
+      "preco": 310.03
+    },
+    {
+      "data": "2026-09-29",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8207",
+      "preco": 269.27
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6887",
+      "preco": 286.29
+    },
+    {
+      "data": "2026-09-30",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5690",
+      "preco": 262.65
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6599",
+      "preco": 249.78
+    },
+    {
+      "data": "2026-10-01",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2520",
+      "preco": 300.43
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8193",
+      "preco": 313.48
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2393",
+      "preco": 346.52
+    },
+    {
+      "data": "2026-10-02",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3321",
+      "preco": 342.0
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8062",
+      "preco": 306.55
+    },
+    {
+      "data": "2026-10-03",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4608",
+      "preco": 320.76
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5324",
+      "preco": 283.94
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6147",
+      "preco": 309.1
+    },
+    {
+      "data": "2026-10-04",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9200",
+      "preco": 328.62
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7094",
+      "preco": 313.19
+    },
+    {
+      "data": "2026-10-05",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1092",
+      "preco": 287.82
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1704",
+      "preco": 271.71
+    },
+    {
+      "data": "2026-10-06",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9152",
+      "preco": 290.44
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6372",
+      "preco": 257.84
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6765",
+      "preco": 314.18
+    },
+    {
+      "data": "2026-10-07",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8887",
+      "preco": 292.26
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6333",
+      "preco": 285.94
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2407",
+      "preco": 300.62
+    },
+    {
+      "data": "2026-10-08",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9709",
+      "preco": 307.56
+    },
+    {
+      "data": "2026-10-09",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5687",
+      "preco": 348.06
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4523",
+      "preco": 284.76
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6152",
+      "preco": 304.35
+    },
+    {
+      "data": "2026-10-10",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6011",
+      "preco": 312.46
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5215",
+      "preco": 324.3
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3859",
+      "preco": 339.25
+    },
+    {
+      "data": "2026-10-11",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4231",
+      "preco": 322.97
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4343",
+      "preco": 252.96
+    },
+    {
+      "data": "2026-10-12",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6974",
+      "preco": 284.36
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8012",
+      "preco": 299.39
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1281",
+      "preco": 290.53
+    },
+    {
+      "data": "2026-10-13",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9777",
+      "preco": 279.93
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6723",
+      "preco": 254.87
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4672",
+      "preco": 304.89
+    },
+    {
+      "data": "2026-10-14",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9349",
+      "preco": 270.95
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6951",
+      "preco": 197.0
+    },
+    {
+      "data": "2026-10-15",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5574",
+      "preco": 192.31
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8352",
+      "preco": 338.7
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3927",
+      "preco": 333.09
+    },
+    {
+      "data": "2026-10-16",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1730",
+      "preco": 318.64
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6304",
+      "preco": 225.72
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7225",
+      "preco": 221.14
+    },
+    {
+      "data": "2026-10-17",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7875",
+      "preco": 214.46
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2803",
+      "preco": 298.5
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5737",
+      "preco": 336.73
+    },
+    {
+      "data": "2026-10-18",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2902",
+      "preco": 354.76
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3314",
+      "preco": 277.53
+    },
+    {
+      "data": "2026-10-19",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9088",
+      "preco": 307.58
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8849",
+      "preco": 277.76
+    },
+    {
+      "data": "2026-10-20",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6409",
+      "preco": 289.58
+    },
+    {
+      "data": "2026-10-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5481",
+      "preco": 258.34
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9552",
+      "preco": 281.2
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5931",
+      "preco": 323.23
+    },
+    {
+      "data": "2026-10-22",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9539",
+      "preco": 298.65
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7026",
+      "preco": 315.47
+    },
+    {
+      "data": "2026-10-23",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8912",
+      "preco": 321.67
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9265",
+      "preco": 294.14
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6269",
+      "preco": 354.11
+    },
+    {
+      "data": "2026-10-24",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6003",
+      "preco": 311.18
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9041",
+      "preco": 303.74
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6059",
+      "preco": 316.05
+    },
+    {
+      "data": "2026-10-25",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9306",
+      "preco": 329.05
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5252",
+      "preco": 279.13
+    },
+    {
+      "data": "2026-10-26",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6951",
+      "preco": 299.87
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6587",
+      "preco": 302.34
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7231",
+      "preco": 292.12
+    },
+    {
+      "data": "2026-10-27",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9603",
+      "preco": 307.18
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2382",
+      "preco": 217.68
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1706",
+      "preco": 230.04
+    },
+    {
+      "data": "2026-10-28",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3259",
+      "preco": 197.91
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3834",
+      "preco": 265.14
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8504",
+      "preco": 280.59
+    },
+    {
+      "data": "2026-10-29",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3905",
+      "preco": 294.28
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9831",
+      "preco": 303.81
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7516",
+      "preco": 368.44
+    },
+    {
+      "data": "2026-10-30",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8430",
+      "preco": 351.34
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5932",
+      "preco": 333.29
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7297",
+      "preco": 362.64
+    },
+    {
+      "data": "2026-10-31",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3392",
+      "preco": 332.5
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2356",
+      "preco": 331.61
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2069",
+      "preco": 334.63
+    },
+    {
+      "data": "2026-11-01",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3010",
+      "preco": 343.11
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9052",
+      "preco": 312.98
+    },
+    {
+      "data": "2026-11-02",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7271",
+      "preco": 307.91
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4069",
+      "preco": 305.77
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4407",
+      "preco": 322.19
+    },
+    {
+      "data": "2026-11-03",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1474",
+      "preco": 314.95
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3289",
+      "preco": 303.74
+    },
+    {
+      "data": "2026-11-04",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1402",
+      "preco": 314.54
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5032",
+      "preco": 311.22
+    },
+    {
+      "data": "2026-11-05",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5995",
+      "preco": 285.6
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7071",
+      "preco": 301.63
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL1312",
+      "preco": 372.78
+    },
+    {
+      "data": "2026-11-06",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3781",
+      "preco": 354.72
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5245",
+      "preco": 349.86
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6833",
+      "preco": 335.8
+    },
+    {
+      "data": "2026-11-07",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5150",
+      "preco": 357.07
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4632",
+      "preco": 316.34
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7234",
+      "preco": 361.17
+    },
+    {
+      "data": "2026-11-08",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1065",
+      "preco": 363.85
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4788",
+      "preco": 305.67
+    },
+    {
+      "data": "2026-11-09",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7070",
+      "preco": 307.16
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8571",
+      "preco": 334.27
+    },
+    {
+      "data": "2026-11-10",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6291",
+      "preco": 307.49
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3422",
+      "preco": 301.64
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6259",
+      "preco": 314.53
+    },
+    {
+      "data": "2026-11-11",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB5826",
+      "preco": 304.53
+    },
+    {
+      "data": "2026-11-12",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6576",
+      "preco": 299.83
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4908",
+      "preco": 322.17
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9967",
+      "preco": 325.26
+    },
+    {
+      "data": "2026-11-13",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4756",
+      "preco": 339.06
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1091",
+      "preco": 307.21
+    },
+    {
+      "data": "2026-11-14",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1611",
+      "preco": 332.74
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1204",
+      "preco": 330.44
+    },
+    {
+      "data": "2026-11-15",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4427",
+      "preco": 374.68
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3503",
+      "preco": 313.68
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4798",
+      "preco": 339.72
+    },
+    {
+      "data": "2026-11-16",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1324",
+      "preco": 331.76
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5751",
+      "preco": 298.07
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9060",
+      "preco": 309.37
+    },
+    {
+      "data": "2026-11-17",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2100",
+      "preco": 328.91
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7100",
+      "preco": 303.24
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5091",
+      "preco": 337.1
+    },
+    {
+      "data": "2026-11-18",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2311",
+      "preco": 288.55
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8774",
+      "preco": 279.6
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5112",
+      "preco": 344.48
+    },
+    {
+      "data": "2026-11-19",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7179",
+      "preco": 330.51
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ8661",
+      "preco": 361.35
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6013",
+      "preco": 372.75
+    },
+    {
+      "data": "2026-11-20",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3594",
+      "preco": 339.22
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6317",
+      "preco": 331.75
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3349",
+      "preco": 358.78
+    },
+    {
+      "data": "2026-11-21",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1111",
+      "preco": 367.11
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4963",
+      "preco": 320.39
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2343",
+      "preco": 354.98
+    },
+    {
+      "data": "2026-11-22",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6951",
+      "preco": 375.07
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1489",
+      "preco": 293.61
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL7882",
+      "preco": 336.84
+    },
+    {
+      "data": "2026-11-23",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7004",
+      "preco": 294.57
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8680",
+      "preco": 347.62
+    },
+    {
+      "data": "2026-11-24",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9414",
+      "preco": 294.3
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5785",
+      "preco": 313.0
+    },
+    {
+      "data": "2026-11-25",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL6804",
+      "preco": 332.99
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6639",
+      "preco": 313.46
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5269",
+      "preco": 316.03
+    },
+    {
+      "data": "2026-11-26",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2128",
+      "preco": 304.68
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9363",
+      "preco": 390.53
+    },
+    {
+      "data": "2026-11-27",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4500",
+      "preco": 348.44
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5199",
+      "preco": 337.36
+    },
+    {
+      "data": "2026-11-28",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8279",
+      "preco": 322.03
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ4336",
+      "preco": 344.39
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL9868",
+      "preco": 347.15
+    },
+    {
+      "data": "2026-11-29",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7129",
+      "preco": 331.61
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5316",
+      "preco": 323.21
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5195",
+      "preco": 353.79
+    },
+    {
+      "data": "2026-11-30",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3304",
+      "preco": 311.56
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5175",
+      "preco": 290.84
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8068",
+      "preco": 350.32
+    },
+    {
+      "data": "2026-12-01",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB3691",
+      "preco": 322.86
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ2470",
+      "preco": 299.78
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4043",
+      "preco": 330.95
+    },
+    {
+      "data": "2026-12-02",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7846",
+      "preco": 297.85
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5421",
+      "preco": 323.43
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3342",
+      "preco": 299.21
+    },
+    {
+      "data": "2026-12-03",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB9992",
+      "preco": 327.92
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ3919",
+      "preco": 318.84
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3854",
+      "preco": 338.17
+    },
+    {
+      "data": "2026-12-04",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7018",
+      "preco": 337.47
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1520",
+      "preco": 360.33
+    },
+    {
+      "data": "2026-12-05",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL5135",
+      "preco": 342.79
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ9965",
+      "preco": 239.34
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL4526",
+      "preco": 280.93
+    },
+    {
+      "data": "2026-12-06",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB6815",
+      "preco": 236.62
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ1150",
+      "preco": 288.95
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2390",
+      "preco": 323.75
+    },
+    {
+      "data": "2026-12-07",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB2859",
+      "preco": 332.89
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5656",
+      "preco": 312.11
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL8244",
+      "preco": 343.3
+    },
+    {
+      "data": "2026-12-08",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB7561",
+      "preco": 292.76
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ6377",
+      "preco": 319.03
+    },
+    {
+      "data": "2026-12-09",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3978",
+      "preco": 310.45
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3619",
+      "preco": 309.26
+    },
+    {
+      "data": "2026-12-10",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB4158",
+      "preco": 320.44
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ7159",
+      "preco": 357.3
+    },
+    {
+      "data": "2026-12-11",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1346",
+      "preco": 347.48
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "VoeJá",
+      "numero_voo": "VJ5605",
+      "preco": 342.81
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL2041",
+      "preco": 382.32
+    },
+    {
+      "data": "2026-12-12",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB1705",
+      "preco": 333.92
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "CeuLinhas",
+      "numero_voo": "CL3283",
+      "preco": 263.53
+    },
+    {
+      "data": "2026-12-13",
+      "companhia": "RotaBrasil",
+      "numero_voo": "RB8558",
+      "preco": 271.7
+    }
+  ]
+}
