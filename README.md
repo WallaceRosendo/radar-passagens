@@ -65,3 +65,19 @@ O usuário escolhe a origem e o destino (o destino só mostra as opções que ex
 2. Abra `http://localhost:8000` no navegador
 
 IMPORTANTE: `dados.json` precisa estar junto aos demais arquivos
+
+## Ideia criativa: gráfico da evolução do preço
+
+Depois de escolher a rota, a tela mostra um gráfico com o menor preço de cada data de voo dos **últimos 30 dias** (contando a partir da data do preço atual). A média usada é de todo o período da rota.
+
+- Cada ponto é um dia, colorido pela mesma regra do aviso: **verde** (bom preço), **cinza** (na média) e **vermelho** (caro).
+- A **linha tracejada** é a média da rota.
+- O **ponto atual** aparece com contorno escuro.
+- Passando o mouse em um ponto, aparece a data, o preço e o voo.
+- Abaixo do gráfico, um resumo diz o **melhor dia para voar** e **quantos dias tiveram bom preço** nesse período.
+
+### Por que isso ajuda quem vai viajar
+
+O aviso de "bom preço" ou "caro" responde se o preço está bom **agora**. O gráfico responde às perguntas que vêm depois: esse preço é comum nessa rota? Os preços oscilam muito? Existe tendência de alta? Com isso a pessoa decide se compra ou se espera.
+
+O gráfico é desenhado com SVG usando `dados.json` como fonte de dados.

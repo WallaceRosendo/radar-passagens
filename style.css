@@ -228,3 +228,39 @@ tr.atual td {
     background: #f5b800;
     color: #3a2c00;
 }
+
+#grafico-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.legenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.ponto {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 5px;
+    border-radius: 50%;
+}
+
+.ponto.atual {
+    background: white;
+    border: 2px solid #272727;
+    width: 12px;
+    height: 12px;
+}
+
+.destaque {
+    margin: 14px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
